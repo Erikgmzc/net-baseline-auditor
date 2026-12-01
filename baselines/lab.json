@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "target": "127.0.0.1",
+    "scanned_hosts": 1,
+    "active_hosts": 1,
+    "ports_checked": [
+      22,
+      80,
+      443,
+      502,
+      3306,
+      8000
+    ],
+    "timestamp_utc": "2026-12-01T14:53:08+00:00"
+  },
+  "hosts": [
+    {
+      "ip": "127.0.0.1",
+      "status": "up",
+      "open_ports": [
+        {
+          "port": 3306,
+          "service": "MySQL",
+          "banner": "J 8.0.36 CtK1i+i^ if\\ q-xKMM)B caching_sha2_password"
+        },
+        {
+          "port": 8000,
+          "service": "HTTP-Alt",
+          "banner": null
+        }
+      ]
+    }
+  ]
+}

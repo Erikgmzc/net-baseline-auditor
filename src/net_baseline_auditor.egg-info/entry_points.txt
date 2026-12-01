@@ -1,0 +1,2 @@
+[console_scripts]
+net-audit = auditor.cli:main

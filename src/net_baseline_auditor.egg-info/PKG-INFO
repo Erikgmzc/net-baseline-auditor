@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: net-baseline-auditor
+Version: 1.0.0
+Summary: Defensive TCP port auditor and baseline drift detector for authorized IT/OT networks.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
