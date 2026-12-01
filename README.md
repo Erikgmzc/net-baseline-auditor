@@ -1,5 +1,7 @@
 # NetBaseline Auditor
 
+[![CI Tests](https://github.com/Erikgmzc/net-baseline-auditor/actions/workflows/tests.yml/badge.svg)](https://github.com/Erikgmzc/net-baseline-auditor/actions/workflows/tests.yml)
+
 Herramienta defensiva de auditoría de puertos TCP y detección de cambios para redes informáticas y OT autorizadas.
 
 NetBaseline Auditor analiza una dirección IP o una subred limitada, identifica puertos abiertos y compara el resultado con un baseline JSON anterior para detectar:
