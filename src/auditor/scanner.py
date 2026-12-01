@@ -28,13 +28,18 @@ def expand_targets(target_spec: str) -> list[str]:
 
 
 def _grab_banner(sock: socket.socket) -> str | None:
-    """Intenta leer un banner inicial corto sin enviar payloads intrusivos."""
+    """Lee un banner inicial corto filtrando bytes de control binarios."""
     try:
         sock.settimeout(0.4)
         data = sock.recv(128)
         if not data:
             return None
-        return data.decode("utf-8", errors="replace").strip().splitlines()[0][:80]
+        cleaned = "".join(
+            ch if 32 <= ord(ch) <= 126 else " "
+            for ch in data.decode("utf-8", errors="ignore")
+        )
+        normalized = " ".join(cleaned.split())
+        return normalized[:80] if normalized else None
     except (socket.timeout, OSError):
         return None
 
